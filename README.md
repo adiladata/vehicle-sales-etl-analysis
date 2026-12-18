@@ -120,10 +120,10 @@ The dashboard includes:
 Vehicle-Sales-ETL-Analysis
 
 ├── python - vehicle_cleaning.py
-│
+
 ├── sql - vehicle_sales_analysis.sql
-│
+
 ├── dashboard - vehicle_sales_dashboard.png
-│
+
 └── README.md
 
